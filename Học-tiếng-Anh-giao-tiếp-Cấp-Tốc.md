@@ -27,4 +27,5 @@ Chỉ cần đáp ứng các điều trên, **Trung Tâm Tiếng Anh NEWSKY** đ
 **[Trung tâm tiếng Anh](http://newsky.edu.vn/) NEWSKY**, hơn 14 năm uy tín và chất lượng trong đào tạo tiếng Anh. Trong đó, khóa học tiếng Anh giao tiếp cấp tốc là một trong những khóa học chất lượng, được tổng hợp qua nhiều năm kinh nghiệm giảng dạy của đội ngũ giáo viên.
 
 **Liên hệ:** 090 999 0130 để được thầy/cô tư vấn miễn phí.
+
 **Địa chỉ:** 292 Âu Cơ, Phường 10, Quận Tân Bình, TpHCM (nằm trong Nhà Thiếu Nhi Quận Tân Bình, TpHCM. Ngay ngã tư Âu Cơ - Lạc Long Quân)
