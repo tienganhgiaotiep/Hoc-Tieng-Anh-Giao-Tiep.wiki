@@ -11,7 +11,7 @@ Không riêng gì tiếng Anh mà bất cứ ngôn ngữ nào cũng vậy nên h
 * "Cấp tốc" trong việc học giao tiếp tiếng Anh được chọn lọc từ giáo viên nhiều kinh nghiệm thay vì tự trải nghiệm rồi tổng hợp.
 * "Cấp tốc" trong việc xây dựng nhóm, mối quan hệ giao tiếp tiếng Anh hằng ngày.
 
-**Khóa học tiếng Anh giao tiếp cấp tốc**  giúp học viên có môi trường học tốt nhất, bới sự gần gũi của giáo viên bạn xứ, sự tự nhiên trong làm việc nhóm:
+**[Khóa học tiếng Anh giao tiếp cấp tốc](https://trungtamtienganhsaigon.wordpress.com/2016/01/27/hoc-tieng-anh-giao-tiep-cap-toc/)**  giúp học viên có môi trường học tốt nhất, bới sự gần gũi của giáo viên bạn xứ, sự tự nhiên trong làm việc nhóm:
 * Giáo viên giàu kinh nghiệm, tâm huyết kết hợp với giáo viên bản xứ.
 * Lớp học cùng trình độ, cùng lứa.
 
